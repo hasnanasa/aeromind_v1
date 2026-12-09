@@ -1,0 +1,9 @@
+langgraph
+longchain
+longchain-openai
+neo4j
+chromadb
+sentence-transformers
+datasets
+fastapi
+uvicorn
